@@ -1,0 +1,599 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FaunaQuest — Active Sanctuary &amp; Quests</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="204b8b8186dfe45f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#006767',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#008282',
+        'light-on-primary-container': '#F3FFFE',
+        'light-secondary': '#9E4300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FF8843',
+        'light-on-secondary-container': '#692B00',
+        'light-tertiary': '#8D3A8D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#AA54A8',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F4',
+        'light-on-background': '#1D1B19',
+        'light-surface': '#FFF8F4',
+        'light-surface-dim': '#DFD9D5',
+        'light-surface-bright': '#FFF8F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F2EF',
+        'light-surface-container': '#F3EDE9',
+        'light-surface-container-high': '#EDE7E3',
+        'light-surface-container-highest': '#E7E1DE',
+        'light-on-surface': '#1D1B19',
+        'light-surface-variant': '#D8E5E4',
+        'light-on-surface-variant': '#3D4949',
+        'light-outline': '#6D7979',
+        'light-outline-variant': '#BCC9C8',
+        'light-inverse-surface': '#32302E',
+        'light-inverse-on-surface': '#F6EFEC',
+        'light-inverse-primary': '#6FD7D6',
+        'dark-primary': '#6FD7D6',
+        'dark-on-primary': '#003737',
+        'dark-primary-container': '#2FA09F',
+        'dark-on-primary-container': '#001515',
+        'dark-secondary': '#FFB690',
+        'dark-on-secondary': '#552100',
+        'dark-secondary-container': '#AD4B00',
+        'dark-on-secondary-container': '#FFE2D5',
+        'dark-tertiary': '#FFAAF9',
+        'dark-on-tertiary': '#59025D',
+        'dark-tertiary-container': '#CA70C6',
+        'dark-on-tertiary-container': '#27002A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#151311',
+        'dark-on-background': '#E7E1DE',
+        'dark-surface': '#151311',
+        'dark-surface-dim': '#151311',
+        'dark-surface-bright': '#3B3936',
+        'dark-surface-container-lowest': '#100E0C',
+        'dark-surface-container-low': '#1D1B19',
+        'dark-surface-container': '#211F1D',
+        'dark-surface-container-high': '#2C2A27',
+        'dark-surface-container-highest': '#373432',
+        'dark-on-surface': '#E7E1DE',
+        'dark-surface-variant': '#3D4949',
+        'dark-on-surface-variant': '#BCC9C8',
+        'dark-outline': '#879392',
+        'dark-outline-variant': '#3D4949',
+        'dark-inverse-surface': '#E7E1DE',
+        'dark-inverse-on-surface': '#32302E',
+        'dark-inverse-primary': '#006A6A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '140ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .habitat-viewport {
+      height: 292px;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(180deg, #0f172a 0%, #1e3a5f 48%, #38bdf8 85%, #e0f2fe 100%);
+    }
+    .pet-stage-rig {
+      position: absolute;
+      left: 50%;
+      bottom: 24px;
+      width: 176px;
+      height: 188px;
+      margin-left: -88px;
+      transform-origin: bottom center;
+      cursor: pointer;
+      z-index: 15;
+    }
+    .pet-breathe-wrap {
+      width: 100%;
+      height: 100%;
+      transform-origin: bottom center;
+      animation: organicBreathe 3.2s ease-in-out infinite;
+    }
+    .pet-stage-rig.hop-boost {
+      animation: joyHop 0.52s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    @keyframes organicBreathe {
+      0%, 100% { transform: scaleY(1) scaleX(1) translateY(0); }
+      50% { transform: scaleY(1.03) scaleX(0.98) translateY(-2px); }
+    }
+    @keyframes joyHop {
+      0% { transform: scale(0.86) translateY(0); }
+      45% { transform: scale(0.92, 0.80) translateY(-22px); }
+      100% { transform: scale(0.86) translateY(0); }
+    }
+    .biome-particle {
+      position: absolute;
+      pointer-events: none;
+      border-radius: 9999px;
+      background: #ffffff;
+      opacity: 0.7;
+      animation: snowDrift 7s linear infinite;
+    }
+    @keyframes snowDrift {
+      0% { transform: translate(0, -10px); opacity: 0; }
+      15% { opacity: 0.85; }
+      85% { opacity: 0.75; }
+      100% { transform: translate(18px, 270px); opacity: 0; }
+    }
+    .ring-progress {
+      transition: stroke-dashoffset 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: rotate(-90deg);
+      transform-origin: 50% 50%;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- =========================================================
+         SHARED APP SHELL HEADER
+         ========================================================= -->
+    <header class="sticky top-0 z-40 border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low/90 dark:bg-dark-surface-container/90 backdrop-blur-md">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <div class="w-10 h-10 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">pets</span>
+          </div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-gutter-sm flex-wrap">
+              <span class="font-headline text-title-lg" data-design-text-token="title-lg">FaunaQuest</span>
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-label-sm" aria-hidden="true">landscape</span>
+                <span data-design-text-token="label-sm">US • High Sierra</span>
+              </span>
+            </div>
+            <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+              Guardian Aarav • Day <span class="font-mono tabular-nums">12</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-mono text-mono-sm tabular-nums">
+            <span class="material-symbols-outlined text-label-sm" aria-hidden="true">local_fire_department</span>
+            <span data-design-text-token="mono-sm">12d</span>
+          </span>
+          <span id="header-gp-pill" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-mono text-mono-sm tabular-nums">
+            <span class="material-symbols-outlined text-label-sm" aria-hidden="true">bolt</span>
+            <span id="header-gp-val" data-design-text-token="mono-sm">240 GP</span>
+          </span>
+          <span class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary-container dark:bg-dark-tertiary-container text-light-on-tertiary-container dark:text-dark-on-tertiary-container font-mono text-mono-sm tabular-nums">
+            <span class="material-symbols-outlined text-label-sm" aria-hidden="true">eco</span>
+            <span data-design-text-token="mono-sm">45 Berries</span>
+          </span>
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" onclick="toggleTheme()" aria-label="Toggle Sanctuary Theme" class="w-10 h-10 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface inline-flex items-center justify-center transition-transform duration-state-change ease-state-change active:scale-95">
+            <span id="theme-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">light_mode</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- =========================================================
+         MAIN BENTO DASHBOARD
+         ========================================================= -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-page-margin py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- LEFT BENTO COLUMN: HABITAT, RINGS, TRAIT & SHIELD (5 COLS) -->
+      <section class="lg:col-span-5 flex flex-col gap-gutter-lg">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-lg">
+          <!-- Live Biome Habitat Viewport -->
+          <div id="habitat-viewport" class="habitat-viewport rounded-lg border border-light-outline-variant dark:border-dark-outline-variant" onclick="pokePet()" role="button" tabindex="0" aria-label="Tap Ember the Sierra Nevada Red Fox to cheer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrARhrF01m3g-Mnh1vJutqsZ3PdGUtfRo4hLweiFNkx3wn6czVosNk2hHtdfxnTFhl67YBS2mRLY18JYHpgHjS8R8bg_oh-F0DDLLPxnc5ozDm3bsyDr93al0srMQ-E7f-vZhPD0oQ1sdy9Dj9LM2YNQS8jfr5aYCcm-0Pnr4xwMx-lfZGcvEvvo2QV-CRy-282-nk-K26qyVa6sU15elLL9Wat-YEqVe8r-rWnRJwa54x8hGBEsIeI" alt="Sierra Nevada Red Fox in misty giant sequoia twilight" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="9d9cbb5ac774ca02===../../images/sierra_red_fox.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-surface-container-lowest/90 via-transparent to-dark-surface-container-lowest/55 pointer-events-none"></div>
+
+            <!-- Top HUD inside Habitat -->
+            <div class="absolute top-gutter-md left-gutter-md right-gutter-md z-20 flex items-center justify-between gap-gutter-sm">
+              <div class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-lowest/85 backdrop-blur-md border border-dark-outline-variant text-dark-on-surface flex items-center gap-gutter-sm">
+                <span class="font-title text-label-lg" data-design-text-token="label-lg">Ember</span>
+                <span class="font-mono text-mono-sm text-dark-primary" data-design-text-token="mono-sm">Sierra Red Fox</span>
+              </div>
+              <div class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-lowest/85 backdrop-blur-md border border-dark-outline-variant text-dark-on-surface flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-label-sm text-dark-secondary" aria-hidden="true">nights_stay</span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Sequoia Mist • 6°C</span>
+              </div>
+            </div>
+
+            <!-- Interactive Speech Toast -->
+            <div id="pet-speech-bubble" class="opacity-0 transition-opacity duration-surface-enter absolute top-14 left-1/2 -translate-x-1/2 z-30 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-lowest/90 text-dark-on-surface border border-dark-outline-variant font-label text-label-sm whitespace-nowrap pointer-events-none">
+              Ember feels vibrant in the Sierra twilight!
+            </div>
+
+            <!-- Bottom Status Bar inside Habitat -->
+            <div class="absolute bottom-gutter-sm left-gutter-md right-gutter-md z-20 px-gutter-md py-gutter-xs rounded-md bg-dark-surface-container-lowest/80 backdrop-blur-md border border-dark-outline-variant text-dark-on-surface flex items-center justify-between">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Juvenile • Vibrant</span>
+              <span class="font-mono text-mono-sm text-dark-on-surface-variant" data-design-text-token="mono-sm">Tap habitat to cheer</span>
+            </div>
+          </div>
+
+          <!-- Dual Telemetry Rings (Vitality & Evolution) -->
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <div class="p-gutter-sm sm:p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant flex items-center gap-gutter-sm sm:gap-gutter-md">
+              <div class="relative w-12 h-12 sm:w-14 sm:h-14 shrink-0 flex items-center justify-center">
+                <svg class="w-12 h-12 sm:w-14 sm:h-14" viewBox="0 0 60 60">
+                  <circle cx="30" cy="30" r="24" fill="none" stroke="currentColor" stroke-width="6" class="text-light-outline-variant dark:text-dark-outline-variant"></circle>
+                  <circle id="vitality-ring-circle" cx="30" cy="30" r="24" fill="none" stroke="#2FA09F" stroke-width="6" stroke-linecap="round" stroke-dasharray="150.8" stroke-dashoffset="24.1" class="ring-progress"></circle>
+                </svg>
+                <span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary absolute" aria-hidden="true">favorite</span>
+              </div>
+              <div class="min-w-0">
+                <div class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase" data-design-text-token="mono-sm">Vitality</div>
+                <div id="vitality-pct-val" class="font-mono text-headline-md tabular-nums text-light-primary dark:text-dark-primary" data-design-text-token="headline-md">84%</div>
+                <div class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Thriving</div>
+              </div>
+            </div>
+
+            <div class="p-gutter-sm sm:p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant flex items-center gap-gutter-sm sm:gap-gutter-md">
+              <div class="relative w-12 h-12 sm:w-14 sm:h-14 shrink-0 flex items-center justify-center">
+                <svg class="w-12 h-12 sm:w-14 sm:h-14" viewBox="0 0 60 60">
+                  <circle cx="30" cy="30" r="24" fill="none" stroke="currentColor" stroke-width="6" class="text-light-outline-variant dark:text-dark-outline-variant"></circle>
+                  <circle id="growth-ring-circle" cx="30" cy="30" r="24" fill="none" stroke="#E1712D" stroke-width="6" stroke-linecap="round" stroke-dasharray="150.8" stroke-dashoffset="54.2" class="ring-progress"></circle>
+                </svg>
+                <span class="material-symbols-outlined text-title-md text-light-secondary dark:text-dark-secondary absolute" aria-hidden="true">psychiatry</span>
+              </div>
+              <div class="min-w-0">
+                <div class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase" data-design-text-token="mono-sm">Evolution</div>
+                <div id="growth-gp-val" class="font-mono text-headline-md tabular-nums text-light-secondary dark:text-dark-secondary" data-design-text-token="headline-md">240 GP</div>
+                <div class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Next: 380 GP</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5-Stage Evolution Stepper -->
+          <div class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Evolution Milestones</span>
+              <span class="font-mono text-mono-sm text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="mono-sm">Stage 3 / 5</span>
+            </div>
+            <div class="grid grid-cols-5 gap-gutter-xs">
+              <div class="py-gutter-xs px-gutter-xs rounded-sm text-center font-label text-label-sm bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">Hatch</div>
+              <div class="py-gutter-xs px-gutter-xs rounded-sm text-center font-label text-label-sm bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">Cub</div>
+              <div class="py-gutter-xs px-gutter-xs rounded-sm text-center font-label text-label-sm bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">Scarf</div>
+              <div class="py-gutter-xs px-gutter-xs rounded-sm text-center font-label text-label-sm bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant">Crown</div>
+              <div class="py-gutter-xs px-gutter-xs rounded-sm text-center font-label text-label-sm bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant">Apex</div>
+            </div>
+          </div>
+
+          <!-- Genetic Trait & Hibernation Shield Strip -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+            <div class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-tertiary dark:text-dark-tertiary" aria-hidden="true">genetics</span>
+              <div class="min-w-0">
+                <div class="font-label text-label-sm text-light-tertiary dark:text-dark-tertiary" data-design-text-token="label-sm">Nocturnal Trait</div>
+                <div class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">+20% GP after 8 PM</div>
+              </div>
+            </div>
+            <button type="button" onclick="toggleHibernationShield()" id="shield-btn" class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant flex items-center gap-gutter-sm text-left hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary dark:text-dark-secondary" aria-hidden="true">shield_moon</span>
+              <div class="min-w-0">
+                <div id="shield-title" class="font-label text-label-sm" data-design-text-token="label-sm">Hibernation Pass</div>
+                <div id="shield-sub" class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Ready (Pause 3d decay)</div>
+              </div>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- RIGHT BENTO COLUMN: NAVIGATION TABS + QUESTS + FOCUS TIMER (7 COLS) -->
+      <section class="lg:col-span-7 flex flex-col gap-gutter-lg">
+        <!-- Shared Navigation Tabs -->
+        <nav aria-label="Sanctuary sections" data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="p-gutter-xs rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-3 gap-gutter-xs">
+          <a href="ActiveSanctuary.html" aria-current="page" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="label-lg">Quests</span>
+          </a>
+          <a href="../squad-biome-wars/SquadBiomeWars.html" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-lg">Squad &amp; Wars</span>
+          </a>
+          <a href="../hall-of-memories/HallOfMemories.html" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">museum</span>
+            <span data-design-text-token="label-lg">Memories</span>
+          </a>
+        </nav>
+
+        <!-- Focus Timer Mode Active Card (1.5x GP Multiplier) -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-12 h-12 rounded-lg bg-light-tertiary-container dark:bg-dark-tertiary-container text-light-on-tertiary-container dark:text-dark-on-tertiary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">timer</span>
+            </div>
+            <div>
+              <div class="flex items-center gap-gutter-sm flex-wrap">
+                <h2 class="font-title text-title-lg" data-design-text-token="title-lg">Focus Timer Mode</h2>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary-container dark:bg-dark-tertiary-container text-light-on-tertiary-container dark:text-dark-on-tertiary-container font-mono text-mono-sm" data-design-text-token="mono-sm">1.5x GP</span>
+              </div>
+              <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Deep Work 45m • Verified elapsed session
+              </p>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <span id="focus-timer-display" class="font-mono text-headline-md tabular-nums" data-design-text-token="headline-md">24:18</span>
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="toggleFocusTimer()" id="focus-timer-btn" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-transform duration-state-change active:scale-95">
+              <span id="focus-btn-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+              <span id="focus-btn-label" data-design-text-token="label-lg">Start Focus</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Daily Survival Quests Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-xl rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-lg">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div>
+              <h1 class="font-headline text-headline-md" data-design-text-token="headline-md">Daily Survival Quests</h1>
+              <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Each habit restores <span class="font-mono text-light-primary dark:text-dark-primary">+15% Vitality</span> and grants <span class="font-mono text-light-secondary dark:text-dark-secondary">+25 GP</span>.
+              </p>
+            </div>
+            <a href="../adoption-studio/AdoptionStudio.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+              <span data-design-text-token="label-sm">Configure</span>
+            </a>
+          </header>
+
+          <div id="quests-list" class="flex flex-col gap-gutter-sm">
+            <!-- Quest 1 (Done) -->
+            <button type="button" onclick="toggleQuest(0)" id="quest-row-0" class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-primary dark:border-dark-primary flex items-center justify-between gap-gutter-md text-left">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span class="w-6 h-6 rounded-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">check</span>
+                </span>
+                <div class="min-w-0">
+                  <div class="font-title text-title-md line-through text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="title-md">Ship 1 GitHub Commit</div>
+                  <div class="text-body-sm text-light-primary dark:text-dark-primary" data-design-text-token="body-sm">Verified via GitHub API</div>
+                </div>
+              </div>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container shrink-0" data-design-text-token="mono-sm">+25 GP</span>
+            </button>
+
+            <!-- Quest 2 (Pending with Focus 1.5x) -->
+            <button type="button" onclick="toggleQuest(1)" id="quest-row-1" class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary flex items-center justify-between gap-gutter-md text-left">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span class="w-6 h-6 rounded-sm border-2 border-light-outline dark:border-dark-outline shrink-0"></span>
+                <div class="min-w-0">
+                  <div class="font-title text-title-md" data-design-text-token="title-md">Deep Work 45m</div>
+                  <div class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Focus Timer Eligible (1.5x GP)</div>
+                </div>
+              </div>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary-container dark:bg-dark-tertiary-container text-light-on-tertiary-container dark:text-dark-on-tertiary-container shrink-0" data-design-text-token="mono-sm">+38 GP</span>
+            </button>
+
+            <!-- Quest 3 (Pending with Health Hook) -->
+            <button type="button" onclick="toggleQuest(2)" id="quest-row-2" class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary flex items-center justify-between gap-gutter-md text-left">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span class="w-6 h-6 rounded-sm border-2 border-light-outline dark:border-dark-outline shrink-0"></span>
+                <div class="min-w-0">
+                  <div class="font-title text-title-md" data-design-text-token="title-md">Walk 8,000 Steps</div>
+                  <div class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Google Fit Sync (6,420 / 8,000)</div>
+                </div>
+              </div>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant shrink-0" data-design-text-token="mono-sm">+25 GP</span>
+            </button>
+
+            <!-- Quest 4 (Pending with Squad Proof Photo) -->
+            <button type="button" onclick="toggleQuest(3)" id="quest-row-3" class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary flex items-center justify-between gap-gutter-md text-left">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span class="w-6 h-6 rounded-sm border-2 border-light-outline dark:border-dark-outline shrink-0"></span>
+                <div class="min-w-0">
+                  <div class="font-title text-title-md" data-design-text-token="title-md">Read 15 Pages</div>
+                  <div class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Optional Squad Proof Snapshot</div>
+                </div>
+              </div>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant shrink-0" data-design-text-token="mono-sm">+25 GP</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Apex Bonus Habit Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container border border-light-secondary dark:border-dark-secondary flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary dark:text-dark-secondary" aria-hidden="true">auto_awesome</span>
+              <h2 class="font-title text-title-lg text-light-secondary dark:text-dark-secondary" data-design-text-token="title-lg">Apex Bonus Habit</h2>
+            </div>
+            <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container" data-design-text-token="mono-sm">+20% Vitality • +40 GP</span>
+          </div>
+          <button type="button" onclick="toggleBonus()" id="bonus-row" class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-secondary dark:hover:border-dark-secondary flex items-center justify-between gap-gutter-md text-left">
+            <div class="flex items-center gap-gutter-md">
+              <span id="bonus-check" class="w-6 h-6 rounded-sm border-2 border-light-secondary dark:border-dark-secondary shrink-0 flex items-center justify-center"></span>
+              <span id="bonus-text" class="font-title text-title-md" data-design-text-token="title-md">Digital Sunset (No Screens 1h Before Bed)</span>
+            </div>
+            <span class="font-label text-label-sm text-light-secondary dark:text-dark-secondary shrink-0" data-design-text-token="label-sm">Ether Wings</span>
+          </button>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    let vitality = 84;
+    let gp = 240;
+    const questStates = [true, false, false, false];
+    const questGp = [25, 38, 25, 25];
+    let bonusDone = false;
+    let timerRunning = false;
+    let timerSeconds = 24 * 60 + 18;
+    let timerInterval = null;
+    let shieldActive = false;
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      document.getElementById('theme-icon').textContent = isDark ? 'light_mode' : 'dark_mode';
+      try { localStorage.setItem('faunaquest_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+    }
+
+    function pokePet() {
+      const rig = document.getElementById('pet-stage-rig');
+      rig.classList.remove('hop-boost');
+      void rig.offsetWidth;
+      rig.classList.add('hop-boost');
+      const bubble = document.getElementById('pet-speech-bubble');
+      bubble.classList.remove('opacity-0');
+      clearTimeout(window._speechTimer);
+      window._speechTimer = setTimeout(() => bubble.classList.add('opacity-0'), 2200);
+    }
+
+    function updateTelemetry() {
+      const circ = 150.8;
+      document.getElementById('vitality-pct-val').textContent = vitality + '%';
+      document.getElementById('growth-gp-val').textContent = gp + ' GP';
+      document.getElementById('header-gp-val').textContent = gp + ' GP';
+      document.getElementById('vitality-ring-circle').style.strokeDashoffset = circ - (vitality / 100) * circ;
+      const pct = Math.min(1, Math.max(0.08, (gp - 130) / (380 - 130)));
+      document.getElementById('growth-ring-circle').style.strokeDashoffset = circ - pct * circ;
+    }
+
+    function toggleQuest(idx) {
+      questStates[idx] = !questStates[idx];
+      const deltaGp = questGp[idx];
+      if (questStates[idx]) {
+        vitality = Math.min(100, vitality + 15);
+        gp += deltaGp;
+        pokePet();
+      } else {
+        vitality = Math.max(10, vitality - 15);
+        gp = Math.max(0, gp - deltaGp);
+      }
+      const row = document.getElementById('quest-row-' + idx);
+      const box = row.querySelector('span');
+      const title = row.querySelector('.font-title');
+      if (questStates[idx]) {
+        row.classList.add('border-light-primary', 'dark:border-dark-primary');
+        box.className = 'w-6 h-6 rounded-sm bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center shrink-0';
+        box.innerHTML = '<span class="material-symbols-outlined text-title-md" aria-hidden="true">check</span>';
+        title.classList.add('line-through', 'text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+      } else {
+        row.classList.remove('border-light-primary', 'dark:border-dark-primary');
+        box.className = 'w-6 h-6 rounded-sm border-2 border-light-outline dark:border-dark-outline shrink-0';
+        box.innerHTML = '';
+        title.classList.remove('line-through', 'text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+      }
+      updateTelemetry();
+    }
+
+    function toggleBonus() {
+      bonusDone = !bonusDone;
+      if (bonusDone) {
+        vitality = Math.min(100, vitality + 20);
+        gp += 40;
+        pokePet();
+      } else {
+        vitality = Math.max(10, vitality - 20);
+        gp = Math.max(0, gp - 40);
+      }
+      const check = document.getElementById('bonus-check');
+      const text = document.getElementById('bonus-text');
+      if (bonusDone) {
+        check.className = 'w-6 h-6 rounded-sm bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary shrink-0 flex items-center justify-center';
+        check.innerHTML = '<span class="material-symbols-outlined text-title-md" aria-hidden="true">check</span>';
+        text.classList.add('line-through');
+      } else {
+        check.className = 'w-6 h-6 rounded-sm border-2 border-light-secondary dark:border-dark-secondary shrink-0 flex items-center justify-center';
+        check.innerHTML = '';
+        text.classList.remove('line-through');
+      }
+      updateTelemetry();
+    }
+
+    function toggleFocusTimer() {
+      timerRunning = !timerRunning;
+      document.getElementById('focus-btn-icon').textContent = timerRunning ? 'pause' : 'play_arrow';
+      document.getElementById('focus-btn-label').textContent = timerRunning ? 'Pause Focus' : 'Start Focus';
+      if (timerRunning) {
+        timerInterval = setInterval(() => {
+          if (timerSeconds > 0) {
+            timerSeconds--;
+            const m = Math.floor(timerSeconds / 60);
+            const s = String(timerSeconds % 60).padStart(2, '0');
+            document.getElementById('focus-timer-display').textContent = m + ':' + s;
+          }
+        }, 1000);
+      } else {
+        clearInterval(timerInterval);
+      }
+    }
+
+    function toggleHibernationShield() {
+      shieldActive = !shieldActive;
+      document.getElementById('shield-title').textContent = shieldActive ? 'Hibernation Active' : 'Hibernation Pass';
+      document.getElementById('shield-sub').textContent = shieldActive ? 'Decay paused for 72h' : 'Ready (Pause 3d decay)';
+    }
+  </script>
+
+
+</body></html>

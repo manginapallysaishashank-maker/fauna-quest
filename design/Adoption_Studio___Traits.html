@@ -1,0 +1,346 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FaunaQuest — Adoption Studio &amp; Traits</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="204b8b8186dfe45f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#006767',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#008282',
+        'light-on-primary-container': '#F3FFFE',
+        'light-secondary': '#9E4300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FF8843',
+        'light-on-secondary-container': '#692B00',
+        'light-tertiary': '#8D3A8D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#AA54A8',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F4',
+        'light-on-background': '#1D1B19',
+        'light-surface': '#FFF8F4',
+        'light-surface-dim': '#DFD9D5',
+        'light-surface-bright': '#FFF8F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F2EF',
+        'light-surface-container': '#F3EDE9',
+        'light-surface-container-high': '#EDE7E3',
+        'light-surface-container-highest': '#E7E1DE',
+        'light-on-surface': '#1D1B19',
+        'light-surface-variant': '#D8E5E4',
+        'light-on-surface-variant': '#3D4949',
+        'light-outline': '#6D7979',
+        'light-outline-variant': '#BCC9C8',
+        'light-inverse-surface': '#32302E',
+        'light-inverse-on-surface': '#F6EFEC',
+        'light-inverse-primary': '#6FD7D6',
+        'dark-primary': '#6FD7D6',
+        'dark-on-primary': '#003737',
+        'dark-primary-container': '#2FA09F',
+        'dark-on-primary-container': '#001515',
+        'dark-secondary': '#FFB690',
+        'dark-on-secondary': '#552100',
+        'dark-secondary-container': '#AD4B00',
+        'dark-on-secondary-container': '#FFE2D5',
+        'dark-tertiary': '#FFAAF9',
+        'dark-on-tertiary': '#59025D',
+        'dark-tertiary-container': '#CA70C6',
+        'dark-on-tertiary-container': '#27002A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#151311',
+        'dark-on-background': '#E7E1DE',
+        'dark-surface': '#151311',
+        'dark-surface-dim': '#151311',
+        'dark-surface-bright': '#3B3936',
+        'dark-surface-container-lowest': '#100E0C',
+        'dark-surface-container-low': '#1D1B19',
+        'dark-surface-container': '#211F1D',
+        'dark-surface-container-high': '#2C2A27',
+        'dark-surface-container-highest': '#373432',
+        'dark-on-surface': '#E7E1DE',
+        'dark-surface-variant': '#3D4949',
+        'dark-on-surface-variant': '#BCC9C8',
+        'dark-outline': '#879392',
+        'dark-outline-variant': '#3D4949',
+        'dark-inverse-surface': '#E7E1DE',
+        'dark-inverse-on-surface': '#32302E',
+        'dark-inverse-primary': '#006A6A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '140ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .preview-habitat {
+      height: 256px;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(180deg, #064e3b 0%, #047857 52%, #34d399 88%, #fef3c7 100%);
+    }
+    .pet-breathe {
+      animation: breathe 3.2s ease-in-out infinite;
+      transform-origin: bottom center;
+    }
+    @keyframes breathe {
+      0%, 100% { transform: scaleY(1) translateY(0); }
+      50% { transform: scaleY(1.03) translateY(-2px); }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-6xl mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+    <!-- Onboarding Studio Header -->
+    <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-10 h-10 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">public</span>
+        </div>
+        <div>
+          <span class="font-mono text-mono-sm uppercase text-light-primary dark:text-dark-primary" data-design-text-token="mono-sm">Adoption Studio</span>
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg" data-design-text-token="display-lg">Bond With a Regional Companion</h1>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../active-sanctuary/ActiveSanctuary.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg">Back to Sanctuary</span>
+        </a>
+        <button type="button" onclick="toggleTheme()" aria-label="Toggle Theme" class="w-10 h-10 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant inline-flex items-center justify-center">
+          <span id="theme-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">light_mode</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Split-Pane Studio Grid -->
+    <main class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- Left Column: Live Preview & Rolled Genetic Trait (5 cols) -->
+      <aside class="lg:col-span-5 lg:sticky lg:top-6 flex flex-col gap-gutter-lg">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+          <div id="preview-habitat" class="preview-habitat rounded-lg border border-light-outline-variant dark:border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrApJwtS8MThI2xkmZyYyuDliK_mj-IYUZaKYDp_XzvNHydzitqEIKeqBAeM-y--0gcyeQVkV-FAK85GKJXbrHXjWFSULS413tfUznwJgQrOz0Pm-myVSVgMT2uoLvWdJnNqMM4U6KJ_mYM_vypZtvFr4IsxW5lkpyLNCzUW4wEGUZo7zxYn82dtiofMHlcLOj3TAp5Uuul89wmXHs8JzV9BdXv6jhQ43b4EmyBY6Vg5Q-uf2CLMzWRh" alt="Clouded Leopard cub in misty Eastern Himalayan bamboo twilight" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="c9d0e8d93e336891===../../images/clouded_leopard.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-surface-container-lowest/80 via-transparent to-dark-surface-container-lowest/40 pointer-events-none"></div>
+            <div class="absolute top-gutter-md left-gutter-md z-20 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-lowest/85 backdrop-blur-md border border-dark-outline-variant text-dark-on-surface">
+              <span id="preview-pet-name" class="font-title text-label-lg" data-design-text-token="label-lg">Kora</span>
+              <span class="font-mono text-mono-sm text-dark-primary" data-design-text-token="mono-sm"> • Hatchling</span>
+            </div>
+          </div>
+
+          <div class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h2 id="preview-species-title" class="font-title text-title-lg" data-design-text-token="title-lg">Clouded Leopard</h2>
+              <span id="preview-biome-badge" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container" data-design-text-token="mono-sm">India • Cloud Forest</span>
+            </div>
+            <p id="preview-species-lore" class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">
+              Elusive marbled-jade climber of the Eastern Himalayas. Thrives on deep-focus streaks and quiet consistency.
+            </p>
+          </div>
+
+          <!-- Genetic Trait Roll Card -->
+          <div class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-tertiary dark:border-dark-tertiary flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="material-symbols-outlined text-title-lg text-light-tertiary dark:text-dark-tertiary" aria-hidden="true">genetics</span>
+              <div class="min-w-0">
+                <div id="trait-name" class="font-title text-title-md text-light-tertiary dark:text-dark-tertiary" data-design-text-token="title-md">Hardy Mutation</div>
+                <div id="trait-desc" class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">20% slower Vitality drain on missed days</div>
+              </div>
+            </div>
+            <button type="button" onclick="rerollTrait()" class="px-gutter-md py-gutter-xs rounded-md bg-light-tertiary-container dark:bg-dark-tertiary-container text-light-on-tertiary-container dark:text-dark-on-tertiary-container font-label text-label-sm shrink-0">
+              <span data-design-text-token="label-sm">Re-roll</span>
+            </button>
+          </div>
+
+          <!-- Survival Pact Warning -->
+          <div class="p-gutter-md rounded-lg bg-light-error-container dark:bg-dark-error-container text-light-on-error-container dark:text-dark-on-error-container flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">warning</span>
+            <p class="text-body-sm" data-design-text-token="body-sm">
+              <strong>Survival Pact:</strong> Completing habits feeds +15% Vitality. Skipping days drains Vitality—at 0%, permadeath archives your companion.
+            </p>
+          </div>
+        </article>
+      </aside>
+
+      <!-- Right Column: Step Configuration (7 cols) -->
+      <section class="lg:col-span-7 flex flex-col gap-gutter-lg">
+        <!-- Step 1: Identity -->
+        <article class="p-gutter-xl rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md" data-design-text-token="headline-md">Guardian &amp; Companion Identity</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Guardian Name</span>
+              <input type="text" value="Aarav" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant font-title text-title-md">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Companion Name</span>
+              <input type="text" value="Kora" oninput="document.getElementById(&#39;preview-pet-name&#39;).textContent = this.value || &#39;Kora&#39;" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant font-title text-title-md">
+            </label>
+          </div>
+        </article>
+
+        <!-- Step 2: Select Country & Native Biome -->
+        <article class="p-gutter-xl rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-headline text-headline-md" data-design-text-token="headline-md">Select Country &amp; Biome</h2>
+            <span class="font-mono text-mono-sm text-light-primary dark:text-dark-primary" data-design-text-token="mono-sm">6 Endemic Regions</span>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-sm">
+            <button type="button" onclick="selectBiome(&#39;US • High Sierra&#39;, &#39;Sequoia Mist&#39;)" class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-left hover:border-light-primary dark:hover:border-dark-primary">
+              <div class="font-title text-title-md" data-design-text-token="title-md">United States</div>
+              <div class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">High Sierra</div>
+            </button>
+            <button type="button" onclick="selectBiome(&#39;India • Cloud Forest&#39;, &#39;Eastern Himalayas&#39;)" class="p-gutter-md rounded-lg bg-light-primary-container/20 dark:bg-dark-primary-container/20 border-2 border-light-primary dark:border-dark-primary text-left">
+              <div class="font-title text-title-md text-light-primary dark:text-dark-primary" data-design-text-token="title-md">India</div>
+              <div class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Cloud Forest</div>
+            </button>
+            <button type="button" onclick="selectBiome(&#39;Mexico • Xochimilco&#39;, &#39;Floating Canals&#39;)" class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-left hover:border-light-primary dark:hover:border-dark-primary">
+              <div class="font-title text-title-md" data-design-text-token="title-md">Mexico</div>
+              <div class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Xochimilco</div>
+            </button>
+            <button type="button" onclick="selectBiome(&#39;Japan • Kushiro&#39;, &#39;Misty Marshlands&#39;)" class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-left hover:border-light-primary dark:hover:border-dark-primary">
+              <div class="font-title text-title-md" data-design-text-token="title-md">Japan</div>
+              <div class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Kushiro Marsh</div>
+            </button>
+            <button type="button" onclick="selectBiome(&#39;Madagascar • Spiny&#39;, &#39;Baobab Twilight&#39;)" class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-left hover:border-light-primary dark:hover:border-dark-primary">
+              <div class="font-title text-title-md" data-design-text-token="title-md">Madagascar</div>
+              <div class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Spiny Forest</div>
+            </button>
+            <button type="button" onclick="selectBiome(&#39;Australia • Dryandra&#39;, &#39;Wandoo Woodland&#39;)" class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-left hover:border-light-primary dark:hover:border-dark-primary">
+              <div class="font-title text-title-md" data-design-text-token="title-md">Australia</div>
+              <div class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Wandoo Bush</div>
+            </button>
+          </div>
+        </article>
+
+        <!-- Step 3: Native Species -->
+        <article class="p-gutter-xl rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md" data-design-text-token="headline-md">Choose Rare Endemic Species</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <button type="button" onclick="selectSpecies(&#39;Clouded Leopard&#39;, &#39;Elusive marbled-jade climber of the Eastern Himalayas. Thrives on deep-focus streaks and quiet consistency.&#39;)" class="p-gutter-md rounded-lg bg-light-secondary-container/20 dark:bg-dark-secondary-container/20 border-2 border-light-secondary dark:border-dark-secondary text-left flex flex-col gap-gutter-xs">
+              <div class="font-title text-title-md" data-design-text-token="title-md">Clouded Leopard</div>
+              <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Marbled canopy climber • High GP ceiling</p>
+            </button>
+            <button type="button" onclick="selectSpecies(&#39;Malabar Large-Spotted Civet&#39;, &#39;Critically rare nocturnal forest dweller of the Western Ghats. Quiet, steady, and resilient.&#39;)" class="p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant text-left flex flex-col gap-gutter-xs hover:border-light-primary dark:hover:border-dark-primary">
+              <div class="font-title text-title-md" data-design-text-token="title-md">Malabar Civet</div>
+              <p class="text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Nocturnal Ghats guardian • Resilient</p>
+            </button>
+          </div>
+        </article>
+
+        <!-- Step 4: Daily Quests & Hatch CTA -->
+        <article class="p-gutter-xl rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md" data-design-text-token="headline-md">Daily Survival Quests</h2>
+          <div class="flex flex-col gap-gutter-sm">
+            <input type="text" value="Deep Work 45m (Focus Timer 1.5x GP)" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+            <input type="text" value="Workout 30m" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+            <input type="text" value="Read 15 Pages" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md">
+          </div>
+          <a href="../active-sanctuary/ActiveSanctuary.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full py-gutter-md px-gutter-lg rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg text-center inline-flex items-center justify-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">egg</span>
+            <span data-design-text-token="label-lg">Hatch Companion &amp; Enter Sanctuary</span>
+          </a>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const traits = [
+      { name: 'Hardy Mutation', desc: '20% slower Vitality drain on missed days' },
+      { name: 'Nocturnal Trait', desc: 'Bonus +20% GP for tasks completed after 8 PM' },
+      { name: 'Solar-Charged', desc: '+10% extra Vitality from morning quests' },
+      { name: 'Squad Kinship', desc: 'Emergency berries heal +15% instead of +10%' }
+    ];
+    let traitIdx = 0;
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      document.getElementById('theme-icon').textContent = isDark ? 'light_mode' : 'dark_mode';
+    }
+    function selectBiome(name, climate) {
+      document.getElementById('preview-biome-badge').textContent = name;
+    }
+    function selectSpecies(name, lore) {
+      document.getElementById('preview-species-title').textContent = name;
+      document.getElementById('preview-species-lore').textContent = lore;
+    }
+    function rerollTrait() {
+      traitIdx = (traitIdx + 1) % traits.length;
+      document.getElementById('trait-name').textContent = traits[traitIdx].name;
+      document.getElementById('trait-desc').textContent = traits[traitIdx].desc;
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,8 @@
+{
+  "name": "FaunaQuest",
+  "description": "Bioregional companion sanctuary with daily survival quests, focus timer boosts, squad care packages, biome wars, and memorial archive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
